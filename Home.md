@@ -1,6 +1,6 @@
 Welcome to the janus wiki!
 
-Janus helps you test that all implementations of interfaces in your project are fulfilling their proper contracts.  Janus will find all implementations of an interface in your project and run your interface tests on all possible instantiations of those classes.
+Janus helps you test that all implementations of interfaces in your project are fulfilling their proper contracts.  Janus finds all implementations of an interface in your project and runs your interface tests on all possible instantiations.
 
 To run Janus:
 * Create a test class for your interface
@@ -9,7 +9,7 @@ To run Janus:
 * Set your test to ```@RunWith(Janus.class)```
 
 ```
-@RunWith(Janus.class)
+@RunWith(Janus.class) 
 @JanusOptions(
         basePackage = "org.janvs.samples"
 )
@@ -23,4 +23,5 @@ public class BubblableTest {
         String string = bubble.bubblify("bubble");
         assertNotNull(string);
     }
+}
 ```
